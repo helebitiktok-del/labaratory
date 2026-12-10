@@ -1,7 +1,7 @@
 print("Hello, World!")
-name = "Максим"          # str
-age = 16                 # int
-height = 1.75            # float
+name = "Володимир"          # str
+age = 17                 # int
+height = 1.86            # float
 is_student = True        # bool
 nothing = None           # NoneType
 numbers = [1, 2, 3]      # list
