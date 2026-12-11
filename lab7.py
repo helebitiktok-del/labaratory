@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-TOKEN = os.getenv("BOT_TOKEN")
+TOKEN = os.getenv("AAH1QeHdaxwqyM_BoXpbmSi2UD4KC5wqKxM")
 
 bot = telebot.TeleBot(TOKEN)
 
