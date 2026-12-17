@@ -1,11 +1,11 @@
 print("Hello, World!")
-name = "Володимир"          # str
-age = 17                 # int
-height = 1.86            # float
+name = "Матвій"          # str
+age = 16                 # int
+height = 1.83            # float
 is_student = True        # bool
 nothing = None           # NoneType
 numbers = [1, 2, 3]      # list
-person = {"name": "Володимир", "age": 17}  # dict
+person = {"name": "Матвій", "age": 17}  # dict
 coordinates = (10, 20)   # tuple
 unique = {1, 2, 3}       # set
 print(name, type(name))
